@@ -57,6 +57,26 @@ Padding(padding: EdgeInsets.all(AppSpacing.spacing16))
 Container(color: context.appColors.background)
 ```
 
+## Automotive UI library & demo
+
+`package:figma_token/auto_ui.dart` exports a component library built strictly
+on the generated tokens — `AutoAppBar`, `AutoButton`, `AutoKeyboard`,
+`AutoCheckbox`, `AutoScrollBar`, `AutoList`/`AutoListTile`, `AutoTextField`,
+`AutoCard`, `AutoMenu`, `AutoQuickControl` — plus token-gap fallbacks
+(`TokenFallbacks`: one documented default per missing Figma variable, reported
+loudly in debug). The companion Flutter app lives in
+[`figma_token_demo/`](figma_token_demo/):
+
+```sh
+cd figma_token_demo && flutter run   # demo screens
+cd figma_token_demo && flutter test  # panel-resolution tests
+flutter test                         # component tests
+```
+
+Demo screens render on the three target panels defined in
+`PanelResolution` (12.3″ 1920×720, 14.3″ 2240×820, 14.6″ 1920×1080) and
+adapt through `LayoutBuilder` — never per-resolution forks.
+
 ## Configuration
 
 `figma_config.yaml` controls output dir, excluded/included collections, alias
