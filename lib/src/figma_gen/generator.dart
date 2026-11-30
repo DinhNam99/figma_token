@@ -33,7 +33,7 @@ class TokenGenerator {
     RawVariablesDocument document,
     FigmaGenConfig config,
   ) {
-    final warnings = <String>[];
+    final warnings = [...document.parseWarnings];
 
     // 1. Collection filtering (excluded_collections / included_collections).
     final includedCollectionIds = <String>{};
@@ -115,7 +115,12 @@ class TokenGenerator {
 
   static String _header(FigmaGenConfig config, RawVariablesDocument document) {
     final source = document.fileKey ?? config.fileKey;
+    final provenance = source != null
+        ? 'Source: Figma file `$source`.'
+        : document.sourceLabel != null
+        ? 'Source: ${document.sourceLabel}.'
+        : '';
     return '${config.effectiveHeader}'
-        '${source == null ? '' : '\n// Source: Figma file `$source`.'}';
+        '${provenance.isEmpty ? '' : '\n// $provenance'}';
   }
 }

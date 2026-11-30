@@ -1,5 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND.
 // Design tokens synced from Figma Variables.
+// Source: design tokens from `tool/fixtures/variables.sample.json` + `tool/fixtures/tokens`.
 
 import 'package:flutter/material.dart';
 

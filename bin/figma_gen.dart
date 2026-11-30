@@ -13,6 +13,7 @@ import 'package:figma_token/src/figma_gen/config.dart';
 import 'package:figma_token/src/figma_gen/env.dart';
 import 'package:figma_token/src/figma_gen/format.dart';
 import 'package:figma_token/src/figma_gen/generator.dart';
+import 'package:figma_token/src/figma_gen/model/dtcg_parser.dart';
 import 'package:figma_token/src/figma_gen/model/raw_models.dart';
 
 const String _usage = '''
@@ -23,7 +24,9 @@ Usage: dart run bin/figma_gen.dart [options]
 Options:
   -c, --config <path>   Config file (default: figma_config.yaml)
   -o, --out <dir>       Override output_dir from the config
-  -s, --source <path>   Read a cached raw API JSON response (offline mode)
+  -s, --source <path>   Offline mode: a cached raw API JSON file, a W3C
+                        design-token (DTCG) file, or a directory of them
+                        (e.g. tool/fixtures/tokens/)
       --check           Do not write: exit 2 if generated output differs
       --clean           Delete stale *.g.dart files in the output dir
       --no-format       Skip the final `dart format` step
@@ -56,6 +59,9 @@ Future<void> main(List<String> arguments) async {
   } on FigmaApiException catch (error) {
     stderr.writeln('error: $error');
     exit(1);
+  } on DtcgParseException catch (error) {
+    stderr.writeln('error: $error');
+    exit(1);
   } on FormatException catch (error) {
     stderr.writeln('error: invalid JSON: ${error.message}');
     exit(1);
@@ -80,25 +86,15 @@ Future<int> _run(_Options options) async {
   config = config.copyWith(
     fileKey: options.fileKey,
     outputDir: options.outputDir,
-    sourceFile: options.sourcePath,
+    sourcePaths: options.sourcePath == null ? null : [options.sourcePath!],
     runFormat: options.format ? null : false,
   );
 
   // ---- 1. Fetch or load raw JSON -----------------------------------------
+  final sourcePaths = config.sourcePaths;
   final RawVariablesDocument document;
-  if (options.sourcePath != null) {
-    final file = File(options.sourcePath!);
-    if (!file.existsSync()) {
-      throw ConfigException('Source file not found: ${options.sourcePath}');
-    }
-    document = RawVariablesDocument.fromJson(
-      jsonDecode(file.readAsStringSync()) as Map<String, dynamic>,
-    );
-    _log(
-      'Loaded ${document.variables.length} variables / '
-      '${document.collections.length} collections from ${options.sourcePath}',
-      verbose: options.verbose,
-    );
+  if (sourcePaths.isNotEmpty) {
+    document = _loadSources(sourcePaths, verbose: options.verbose);
   } else {
     final fileKey =
         config.fileKey ??
@@ -178,6 +174,92 @@ Future<int> _run(_Options options) async {
     '(${written.length} written, ${stale.length} deleted).',
   );
   return 0;
+}
+
+/// Loads offline sources (the `source` list from the config, or `--source`).
+///
+/// Each entry is a file or a directory of `*.json` files. Formats may be
+/// mixed: Figma REST response files and W3C design-token (DTCG) files are
+/// parsed separately and **merged into one document** — e.g. the sample
+/// fixture provides colors/spacing/... while `tool/fixtures/tokens/`
+/// contributes the brand typography modes.
+RawVariablesDocument _loadSources(List<String> paths, {required bool verbose}) {
+  final files = <File>[];
+  for (final path in paths) {
+    final directory = Directory(path);
+    if (directory.existsSync()) {
+      final jsonFiles =
+          (directory
+              .listSync(recursive: true)
+              .whereType<File>()
+              .where((file) => file.path.endsWith('.json'))
+              .toList()
+            ..sort((a, b) => a.path.compareTo(b.path)));
+      if (jsonFiles.isEmpty) {
+        throw ConfigException('No *.json files found in directory: $path');
+      }
+      files.addAll(jsonFiles);
+    } else {
+      final file = File(path);
+      if (!file.existsSync()) {
+        throw ConfigException('Source not found: $path');
+      }
+      files.add(file);
+    }
+  }
+
+  final decoded = <DtcgSource>[];
+  for (final file in files) {
+    final json = jsonDecode(file.readAsStringSync());
+    if (json is! Map<String, dynamic>) {
+      throw DtcgParseException('${file.path}: expected a JSON object.');
+    }
+    decoded.add(DtcgSource(path: file.path, json: json));
+  }
+
+  final dtcg = <DtcgSource>[];
+  final rest = <DtcgSource>[];
+  for (final source in decoded) {
+    (looksLikeDtcg(source.json) ? dtcg : rest).add(source);
+  }
+  if (rest.length > 1) {
+    throw ConfigException(
+      'Only one Figma REST response file is supported, found ${rest.length}: '
+      '${rest.map((source) => source.path).join(', ')}',
+    );
+  }
+
+  final label =
+      'design tokens from ${paths.map((path) => '`$path`').join(' + ')}';
+  final documents = <RawVariablesDocument>[];
+  if (rest.isNotEmpty) {
+    final json = rest.single.json;
+    if (!looksLikeFigmaRest(json)) {
+      throw DtcgParseException(
+        '${rest.single.path} is neither a Figma REST response nor W3C '
+        'design-token JSON.',
+      );
+    }
+    documents.add(RawVariablesDocument.fromJson(json));
+  }
+  if (dtcg.isNotEmpty) {
+    documents.add(parseDtcg(dtcg));
+  }
+  final merged = RawVariablesDocument.mergeAll(
+    documents,
+    sourceLabel: dtcg.isNotEmpty ? label : null,
+  );
+
+  for (final file in files) {
+    _log('  source: ${file.path}', verbose: verbose);
+  }
+  _log(
+    'Loaded ${merged.variables.length} variables / '
+    '${merged.collections.length} collections from ${paths.join(', ')}'
+    '${dtcg.isNotEmpty ? ' (W3C design tokens)' : ''}',
+    verbose: verbose,
+  );
+  return merged;
 }
 
 /// Writes the generated files into a temp dir, runs `dart format` on them

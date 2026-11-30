@@ -29,8 +29,13 @@ google_fonts: false
 # Fallback fontFamily for text styles that do not define one.
 default_font_family: null
 
-# Optional path to a cached raw API response (offline mode / fixtures).
-source: null
+# Offline sources, merged into one document: a cached raw API response
+# (Figma REST) and/or W3C design-token (DTCG) files or directories.
+# Each entry is a file or a directory of *.json files. Empty/null list =
+# fetch live from the Figma API (needs FIGMA_TOKEN).
+source:
+  - tool/fixtures/variables.sample.json
+  - tool/fixtures/tokens
 
 # Optional custom header for generated files.
 # header: "// GENERATED CODE - DO NOT MODIFY BY HAND."
@@ -39,6 +44,8 @@ source: null
 env_file: .env
 
 # Figma mode names used for ThemeData.light() / ThemeData.dark().
+# Modes not listed here fall back to the collection's first/last mode
+# (e.g. brand modes like Infiniti/Nissan).
 theme:
   light_mode: "Light"
   dark_mode: "Dark"

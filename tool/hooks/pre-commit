@@ -7,9 +7,10 @@
 #
 # Bypass with: git commit --no-verify
 #
-# Uses the offline fixture by default so it works without a Figma token.
+# Uses the offline `source:` list from figma_config.yaml (REST sample +
+# tool/fixtures/tokens/) so it works without a Figma token.
 # To gate on the real Figma file instead, set FIGMA_TOKEN / FILE_KEY in your
-# environment (or .env) and drop the --source argument.
+# environment (or .env) and empty the `source:` list in figma_config.yaml.
 set -eu
 
 root="$(git rev-parse --show-toplevel)"
@@ -23,12 +24,10 @@ if ! git diff --cached --quiet -- \
     exit 0
   fi
 
-  if ! dart run bin/figma_gen.dart \
-    --source tool/fixtures/variables.sample.json \
-    --check; then
+  if ! dart run bin/figma_gen.dart --check; then
     echo "" >&2
     echo "pre-commit: generated design tokens are stale." >&2
-    echo "Run: dart run bin/figma_gen.dart --source tool/fixtures/variables.sample.json" >&2
+    echo "Run: dart run bin/figma_gen.dart" >&2
     echo "and stage the changes (or commit with --no-verify)." >&2
     exit 1
   fi

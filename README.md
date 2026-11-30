@@ -1,24 +1,31 @@
 # figma_token
 
 Design-token pipeline for Flutter: fetches **Figma Variables** over the REST
-API and generates type-safe Dart/Flutter code — colors, spacing, radius, sizes,
-typography, shadows, and a `ThemeExtension`-based theme with Light/Dark mode
-support.
+API and/or reads **W3C design-token (DTCG) JSON files**, then generates
+type-safe Dart/Flutter code — colors, spacing, radius, sizes, typography,
+shadows, and a `ThemeExtension`-based theme with Light/Dark and brand mode
+(Infiniti/Nissan) support.
 
 > Full guide: **[docs/figma_codegen.md](docs/figma_codegen.md)**
 > (pipeline, API setup, config reference, sample JSON, CI/CD).
 
 ## Features
 
-- **Live fetch or offline fixture** — `GET /v1/files/:key/variables/local`
-  (`file_variables:read` scope) or `--source <cached.json>`.
+- **Live fetch or offline sources** — `GET /v1/files/:key/variables/local`
+  (`file_variables:read` scope), or a `source:` list in `figma_config.yaml`
+  mixing a cached REST response with design-token files/directories
+  (`--source <path>` overrides ad hoc).
+- **Design-token (DTCG) support** — nested groups, `$type`/`$value`,
+  `{a.b.c}` references, `com.figma.*` metadata; files with identical
+  structure merge into one collection with one mode per file.
 - **Alias-aware** — resolves reference chains across collections and modes;
   circular references and runaway depths are detected, never looped on.
 - **Mode-safe codegen** — single-mode collections become `abstract final
   class` constants; multi-mode collections become `ThemeExtension`s with a
   `static const` instance per Figma mode. No mode-dependent value is ever
   hardcoded in widget code: read colors through `context.appColors` /
-  `Theme.of(context)` and Light/Dark switching just works.
+  `Theme.of(context)` and Light/Dark switching just works; brand typography
+  through `context.appTypographyVariants`.
 - **Type safe & deterministic** — `Color`/`double`/`String`/`bool`/`TextStyle`/
   `BoxShadow` are preserved; identifiers are sanitized (snake/camel, keyword
   escaping, collision-free); same input ⇒ byte-identical output.
@@ -29,10 +36,14 @@ support.
 ```sh
 flutter pub get
 
-# Offline (checked-in sample fixture — no token needed):
-dart run bin/figma_gen.dart --source tool/fixtures/variables.sample.json
+# Offline (source list from figma_config.yaml — REST sample + design
+# tokens in tool/fixtures/tokens/; no token needed):
+dart run bin/figma_gen.dart
 
-# Live (put FIGMA_TOKEN + FILE_KEY in .env first):
+# Ad-hoc override (single file or directory):
+dart run bin/figma_gen.dart --source tool/fixtures/tokens
+
+# Live (put FIGMA_TOKEN + FILE_KEY in .env first, empty the source list):
 dart run bin/figma_gen.dart
 ```
 
@@ -52,9 +63,17 @@ MaterialApp(
 
 // Mode-independent tokens are plain constants:
 Padding(padding: EdgeInsets.all(AppSpacing.spacing16))
+AppTypography.bodyRegular   // const TextStyle
 
 // Mode-dependent tokens come from the context (never a static field):
 Container(color: context.appColors.background)
+
+// Brand typography modes (one ThemeExtension instance per mode):
+DefaultTextStyle(
+  style: context.appTypographyVariants.displayLg,
+)
+// or pick a mode explicitly:
+AppTypographyVariants.fromMode('Nissan').displayLg
 ```
 
 ## Automotive UI library & demo
@@ -79,8 +98,9 @@ adapt through `LayoutBuilder` — never per-resolution forks.
 
 ## Configuration
 
-`figma_config.yaml` controls output dir, excluded/included collections, alias
-depth, theme mode names, category keywords, and more — see the
+`figma_config.yaml` controls the merged offline `source:` list, output dir,
+excluded/included collections, alias depth, theme mode names, category
+keywords, and more — see the
 [config reference](docs/figma_codegen.md#configuration).
 
 ## CI/CD
@@ -95,7 +115,7 @@ depth, theme mode names, category keywords, and more — see the
 ```sh
 dart analyze   # lint gate
 dart format .  # formatter
-flutter test   # alias resolver, naming, generator tests
+flutter test   # alias resolver, naming, generator, DTCG parser tests
 ```
 
 ## Additional information

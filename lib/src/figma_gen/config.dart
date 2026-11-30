@@ -129,7 +129,7 @@ class FigmaGenConfig {
     this.googleFonts = false,
     this.envFile = '.env',
     this.header,
-    this.sourceFile,
+    this.sourcePaths = const [],
     this.defaultFontFamily,
     this.categoryKeywords = const CategoryKeywords(),
     this.theme = const ThemeConfig(),
@@ -147,8 +147,10 @@ class FigmaGenConfig {
   final String? envFile;
   final String? header;
 
-  /// Optional path to a cached raw API response for offline runs.
-  final String? sourceFile;
+  /// Offline sources: cached Figma REST responses and/or W3C design-token
+  /// (DTCG) files or directories. Multiple sources are merged into one
+  /// document (see `bin/figma_gen.dart`). Empty = live API fetch.
+  final List<String> sourcePaths;
 
   /// Fallback `fontFamily` for text styles that do not define one.
   final String? defaultFontFamily;
@@ -200,6 +202,20 @@ class FigmaGenConfig {
       return value.map((e) => e.toString()).toList();
     }
 
+    // `source` may be a single path or a list of paths that get merged.
+    final sourceNode = document['source'];
+    final sourcePaths = switch (sourceNode) {
+      null => const <String>[],
+      YamlList _ =>
+        sourceNode
+            .map((e) => e.toString().trim())
+            .where((e) => e.isNotEmpty)
+            .toList(),
+      final other => [
+        other.toString().trim(),
+      ].where((e) => e.isNotEmpty).toList(),
+    };
+
     String? optionalString(String key) {
       final value = document[key];
       if (value == null) return null;
@@ -221,7 +237,7 @@ class FigmaGenConfig {
       googleFonts: googleFonts is bool ? googleFonts : false,
       envFile: optionalString('env_file') ?? '.env',
       header: optionalString('header'),
-      sourceFile: optionalString('source'),
+      sourcePaths: sourcePaths,
       defaultFontFamily: optionalString('default_font_family'),
       categoryKeywords: CategoryKeywords.fromYaml(
         document['categories'] as YamlMap?,
@@ -234,7 +250,7 @@ class FigmaGenConfig {
   FigmaGenConfig copyWith({
     String? fileKey,
     String? outputDir,
-    String? sourceFile,
+    List<String>? sourcePaths,
     bool? runFormat,
   }) {
     return FigmaGenConfig(
@@ -247,7 +263,7 @@ class FigmaGenConfig {
       googleFonts: googleFonts,
       envFile: envFile,
       header: header,
-      sourceFile: sourceFile ?? this.sourceFile,
+      sourcePaths: sourcePaths ?? this.sourcePaths,
       defaultFontFamily: defaultFontFamily,
       categoryKeywords: categoryKeywords,
       theme: theme,

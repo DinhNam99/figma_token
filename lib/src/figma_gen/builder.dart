@@ -4,6 +4,7 @@ import 'ir/class_spec.dart';
 import 'model/resolved_value.dart';
 import 'naming.dart';
 import 'resolve/token_resolver.dart';
+import 'text_prop.dart';
 
 /// Result of turning resolved tokens into class-level IR.
 class ClassBuildResult {
@@ -119,7 +120,9 @@ class TokenClassBuilder {
       );
     }
 
-    _add(classes, _typographyClass(typographyGroups));
+    for (final spec in _typographyClasses(typographyGroups)) {
+      _add(classes, spec);
+    }
 
     final shadowTokens = sorted
         .where((t) => t.category == TokenCategory.shadow)
@@ -303,14 +306,43 @@ class TokenClassBuilder {
     return true;
   }
 
-  ClassSpec? _typographyClass(Map<String, _TypographyGroup> groups) {
+  /// Typography splits like colors do (`AppPalette` vs `AppColors`):
+  /// mode independent text styles stay `static const` fields of
+  /// `AppTypography`, mode dependent ones become the `ThemeExtension`
+  /// `AppTypographyVariants` (one instance per Figma mode). This keeps
+  /// `AppTypography.bodyRegular` style call sites const-correct even when
+  /// brand modes exist.
+  List<ClassSpec> _typographyClasses(Map<String, _TypographyGroup> groups) {
+    if (groups.isEmpty) return const [];
+    final single = <String, _TypographyGroup>{};
+    final multi = <String, _TypographyGroup>{};
+    for (final entry in groups.entries) {
+      final isMultiMode = entry.value.tokens.any((token) => token.isMultiMode);
+      (isMultiMode ? multi : single)[entry.key] = entry.value;
+    }
+    final specs = <ClassSpec>[];
+    final base = _typographyClass(single, variants: false);
+    if (base != null) specs.add(base);
+    final variants = _typographyClass(multi, variants: true);
+    if (variants != null) specs.add(variants);
+    return specs;
+  }
+
+  ClassSpec? _typographyClass(
+    Map<String, _TypographyGroup> groups, {
+    required bool variants,
+  }) {
     if (groups.isEmpty) return null;
+    final className = variants ? 'AppTypographyVariants' : 'AppTypography';
+    final fileName = variants
+        ? 'app_typography_variants.g.dart'
+        : 'app_typography.g.dart';
     final ordered = groups.entries.toList()
       ..sort((a, b) => a.key.toLowerCase().compareTo(b.key.toLowerCase()));
 
     final allTokens = [for (final entry in ordered) ...entry.value.tokens];
     final modes = modeUnion(allTokens);
-    final used = <String>{'AppTypography', 'fromMode', 'copyWith', 'lerp'};
+    final used = <String>{className, 'fromMode', 'copyWith', 'lerp'};
     final fields = <FieldSpec>[];
     var constSafe = true;
 
@@ -336,13 +368,22 @@ class TokenClassBuilder {
 
     if (fields.isEmpty) return null;
     return ClassSpec(
-      className: 'AppTypography',
-      fileName: 'app_typography.g.dart',
+      className: className,
+      fileName: fileName,
       doc: [
-        'Text styles composed from Figma typography tokens.',
-        if (modes.isNotEmpty) ...[
+        if (variants) ...[
+          'Mode dependent text styles, one instance per Figma mode.',
           '',
-          'Mode dependent: read via `Theme.of(context).extension<AppTypography>()`.',
+          'Never read these from a static field: resolve them through',
+          '`Theme.of(context).extension<$className>()` (or the generated',
+          '`context.${toCamelCase(className)}`) so mode switching works',
+          'without rebuilding token files.',
+        ] else ...[
+          'Text styles composed from Figma typography tokens.',
+          if (modes.isNotEmpty) ...[
+            '',
+            'Mode dependent: read via `Theme.of(context).extension<$className>()`.',
+          ],
         ],
         if (config.googleFonts) ...[
           '',
@@ -528,23 +569,7 @@ class TokenClassBuilder {
   }
 
   /// `font-size` / `line-height` / `letter-spacing` aliases.
-  static String? _textProp(String segment) {
-    final normalized = _normalizeProp(segment);
-    return switch (normalized) {
-      'fontsize' || 'size' || 'pixels' => 'fontSize',
-      'lineheight' ||
-      'leading' ||
-      'linespacing' ||
-      'linespacingpx' => 'lineHeight',
-      'letterspacing' || 'tracking' || 'letterspace' => 'letterSpacing',
-      'weight' || 'fontweight' => 'weight',
-      'family' || 'fontfamily' || 'typeface' || 'font' => 'family',
-      'style' || 'fontstyle' => 'style',
-      'decoration' || 'textdecoration' => 'decoration',
-      'color' => 'color',
-      _ => null,
-    };
-  }
+  static String? _textProp(String segment) => textPropOf(segment);
 
   // ---------------------------------------------------------------------------
   // Shadows

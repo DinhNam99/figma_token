@@ -1,6 +1,7 @@
 import 'config.dart';
 import 'model/raw_models.dart';
 import 'naming.dart';
+import 'text_prop.dart';
 
 /// The generated-code category a token belongs to.
 enum TokenCategory {
@@ -81,6 +82,13 @@ class TokenClassifier {
         // category wins; see CategoryKeywords.priority).
         for (final (name, list) in keywords.priority) {
           if (_matches(path, list)) {
+            // A *scale entry* like `font-size/24`, `line-height/32` or
+            // `font-weight/300`: the parent names a text-style property and
+            // the leaf carries the value. These are numeric constants, not
+            // TextStyle parts (whose part name comes from the leaf).
+            if (name == 'typography' && _isScaleEntry(path)) {
+              return _token(variable, path, TokenCategory.size);
+            }
             return _token(variable, path, switch (name) {
               'shadow' => TokenCategory.shadow,
               'typography' => TokenCategory.typography,
@@ -130,5 +138,14 @@ class TokenClassifier {
       }
     }
     return false;
+  }
+
+  /// `font-size/24` / `letter-spacing/-0_5` / `font-weight/300`: the parent
+  /// segment names a text-style property, the leaf does not — so the leaf is
+  /// a *value*, not a TextStyle part.
+  static bool _isScaleEntry(List<String> path) {
+    if (path.length < 2) return false;
+    if (textPropOf(path.last) != null) return false;
+    return textPropOf(path[path.length - 2]) != null;
   }
 }

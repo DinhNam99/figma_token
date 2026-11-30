@@ -119,6 +119,8 @@ class RawVariablesDocument {
     required this.collections,
     required this.variables,
     this.fileKey,
+    this.sourceLabel,
+    this.parseWarnings = const [],
   });
 
   final Map<String, RawCollection> collections;
@@ -126,6 +128,14 @@ class RawVariablesDocument {
 
   /// Set when the document came from a live API call (used in file headers).
   final String? fileKey;
+
+  /// Provenance for non-REST sources (e.g. design-token files), used in
+  /// generated file headers when [fileKey] is absent.
+  final String? sourceLabel;
+
+  /// Non-fatal problems found while parsing (unsupported tokens, broken
+  /// references, ...). The generator forwards them as warnings.
+  final List<String> parseWarnings;
 
   /// Accepts the official body (`{"status":..., "meta": {...}}`), the bare
   /// `meta` object, and fixtures that wrap everything under `meta`.
@@ -158,6 +168,45 @@ class RawVariablesDocument {
             ),
       },
       fileKey: json['fileKey'] as String?,
+    );
+  }
+
+  /// Combines documents from several offline sources (e.g. a Figma REST
+  /// response plus W3C design-token files) into one document.
+  ///
+  /// Token ids must be unique across sources — REST ids like `12:34` never
+  /// clash with the `dtcg-...` ids of design-token files. [sourceLabel]
+  /// overrides the provenance used in generated file headers; without it a
+  /// single document keeps its own label, merged documents get none.
+  factory RawVariablesDocument.mergeAll(
+    List<RawVariablesDocument> documents, {
+    String? sourceLabel,
+  }) {
+    if (documents.isEmpty) {
+      throw ArgumentError('documents must not be empty');
+    }
+    final collections = <String, RawCollection>{};
+    final variables = <String, RawVariable>{};
+    final warnings = <String>[];
+    final collisions = <String>[];
+    for (final document in documents) {
+      collisions.addAll(document.variables.keys.where(variables.containsKey));
+      collections.addAll(document.collections);
+      variables.addAll(document.variables);
+      warnings.addAll(document.parseWarnings);
+    }
+    if (collisions.isNotEmpty) {
+      throw ArgumentError(
+        'Duplicate token ids across sources: ${collisions.join(', ')}',
+      );
+    }
+    return RawVariablesDocument(
+      collections: collections,
+      variables: variables,
+      sourceLabel:
+          sourceLabel ??
+          (documents.length == 1 ? documents.single.sourceLabel : null),
+      parseWarnings: warnings,
     );
   }
 }

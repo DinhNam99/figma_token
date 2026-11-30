@@ -1,5 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND.
 // Design tokens synced from Figma Variables.
+// Source: design tokens from `tool/fixtures/variables.sample.json` + `tool/fixtures/tokens`.
 
 /// Design tokens generated from Figma (spacing category).
 abstract final class AppSpacing {

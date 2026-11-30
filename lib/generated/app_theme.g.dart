@@ -1,10 +1,12 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND.
 // Design tokens synced from Figma Variables.
+// Source: design tokens from `tool/fixtures/variables.sample.json` + `tool/fixtures/tokens`.
 
 import 'package:flutter/material.dart';
 import 'app_colors.g.dart';
 import 'app_strings.g.dart';
 import 'app_booleans.g.dart';
+import 'app_typography_variants.g.dart';
 
 /// Theme factories wired to the generated design tokens.
 ///
@@ -19,6 +21,7 @@ abstract final class AppThemeData {
     AppColors.light,
     AppStrings.light,
     AppBooleans.light,
+    AppTypographyVariants.infiniti,
   ]);
 
   /// Theme for the Figma `Dark` mode.
@@ -26,6 +29,7 @@ abstract final class AppThemeData {
     AppColors.dark,
     AppStrings.dark,
     AppBooleans.dark,
+    AppTypographyVariants.nissan,
   ]);
 
   static ThemeData _build(
@@ -72,4 +76,11 @@ extension AppStringsContext on BuildContext {
 extension AppBooleansContext on BuildContext {
   AppBooleans get appBooleans =>
       Theme.of(this).extension<AppBooleans>() ?? AppBooleans.light;
+}
+
+/// Mode aware `AppTypographyVariants` for the current theme.
+extension AppTypographyVariantsContext on BuildContext {
+  AppTypographyVariants get appTypographyVariants =>
+      Theme.of(this).extension<AppTypographyVariants>() ??
+      AppTypographyVariants.infiniti;
 }

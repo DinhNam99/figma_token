@@ -1,48 +1,54 @@
 # Figma Variables → Dart/Flutter codegen
 
 A design-token pipeline that reads [Figma Variables](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma)
-over the REST API and emits type-safe Dart: constants for mode-independent
-tokens, `ThemeExtension`s for mode-dependent ones, and a `ThemeData` factory
-wired to Light/Dark modes.
+over the REST API **and/or W3C design-token (DTCG) JSON files** (e.g.
+Figma's design-token export in `tool/fixtures/tokens/`) and emits type-safe
+Dart: constants for mode-independent tokens, `ThemeExtension`s for
+mode-dependent ones (Light/Dark, brand modes like Infiniti/Nissan, …), and a
+`ThemeData` factory wired to the configured modes.
 
 ## Pipeline
 
 ```
-┌──────────────────────────┐
-│ Figma REST API           │  GET /v1/files/:key/variables/local
-│ (or --source raw JSON)   │  auth: X-Figma-Token (file_variables:read)
-└────────────┬─────────────┘
-             │ raw JSON
+┌───────────────────────────────┐
+│ Sources                       │  GET /v1/files/:key/variables/local
+│  • Figma REST API             │  auth: X-Figma-Token (file_variables:read)
+│  • offline `source:` list     │  REST JSON files, W3C design-token (DTCG)
+│    (figma_config.yaml)        │  *.json files or whole directories
+└────────────┬──────────────────┘
+             │ raw JSON (formats may be mixed)
              ▼
-┌──────────────────────────┐
-│ Tolerant parser          │  lib/src/figma_gen/model/raw_models.dart
-│ RawCollections/Variables │  unknown keys ignored, fixtures == API response
-└────────────┬─────────────┘
-             │
+┌───────────────────────────────┐
+│ Load + merge                  │  bin/figma_gen.dart
+│ REST parser + DTCG parser     │  model/raw_models.dart, model/dtcg_parser.dart
+│ RawCollections/Variables      │  unknown keys ignored; DTCG files with the
+│                               │  same structure merge into one collection
+└────────────┬──────────────────┘  with one mode per file
+             │ one RawVariablesDocument
              ▼
-┌──────────────────────────┐
-│ Alias resolver           │  lib/src/figma_gen/resolve/alias_resolver.dart
-│ chains / cycles / depth  │  visited-set + max_alias_depth, per-mode values
-└────────────┬─────────────┘
+┌───────────────────────────────┐
+│ Alias resolver               │  lib/src/figma_gen/resolve/alias_resolver.dart
+│ chains / cycles / depth       │  visited-set + max_alias_depth, per-mode values
+└────────────┬──────────────────┘
              │ ResolvedValue (literal per mode)
              ▼
-┌──────────────────────────┐
-│ Token resolver +         │  resolve/token_resolver.dart, classify.dart
-│ classifier               │  category by path keywords: shadow → typography
-│                          │  → spacing → radius → size; COLOR → color
-└────────────┬─────────────┘
+┌───────────────────────────────┐
+│ Token resolver +              │  resolve/token_resolver.dart, classify.dart
+│ classifier                    │  category by path keywords: shadow → typography
+│                               │  → spacing → radius → size; COLOR → color
+└────────────┬──────────────────┘
              │ tokens grouped by category & mode
              ▼
-┌──────────────────────────┐
-│ IR + emitters            │  ir/class_spec.dart, builder.dart, emit/*
-│ ClassSpec / FieldSpec    │  single-mode → `abstract final class` consts
-│                          │  multi-mode → ThemeExtension + per-mode getters
-└────────────┬─────────────┘
+┌───────────────────────────────┐
+│ IR + emitters                 │  ir/class_spec.dart, builder.dart, emit/*
+│ ClassSpec / FieldSpec         │  single-mode → `abstract final class` consts
+│                               │  multi-mode → ThemeExtension + per-mode getters
+└────────────┬──────────────────┘
              │ raw Dart source
              ▼
-┌──────────────────────────┐
-│ `dart format` (temp dir) │  format.dart — compared, never rewrites blindly
-└────────────┬─────────────┘
+┌───────────────────────────────┐
+│ `dart format` (temp dir)      │  format.dart — compared, never rewrites blindly
+└────────────┬──────────────────┘
              │
              ▼
       *.g.dart files  +  app_tokens.dart barrel
@@ -77,15 +83,70 @@ CLI entrypoint: `bin/figma_gen.dart`. Library code: `lib/src/figma_gen/`.
 
 ### Offline mode (fixtures / no token)
 
-Cache a raw API response and feed it back with `--source`:
+The `source:` list in `figma_config.yaml` (or a single `--source <path>`)
+replaces the live fetch. Each entry is a file **or a directory** of
+`*.json` files, and formats may be mixed — all entries are parsed and
+**merged into one document**:
 
-```sh
-dart run bin/figma_gen.dart --source tool/fixtures/variables.sample.json
+```yaml
+source:
+  - tool/fixtures/variables.sample.json   # Figma REST response fixture
+  - tool/fixtures/tokens                 # directory of design-token files
 ```
 
-`tool/fixtures/variables.sample.json` is a checked-in sample response
-(3 collections, 43 variables, Light/Dark modes, a 2-hop alias chain) used by
-tests and CI.
+```sh
+# uses the source list from figma_config.yaml:
+dart run bin/figma_gen.dart
+
+# ad-hoc override (single file or directory):
+dart run bin/figma_gen.dart --source tool/fixtures/tokens
+```
+
+- `tool/fixtures/variables.sample.json` — a checked-in REST sample response
+  (3 collections, 43 variables, Light/Dark modes, a 2-hop alias chain).
+- `tool/fixtures/tokens/` — W3C design-token exports (see below):
+  `tokens.json` (primitives, mode `Value`) plus `infiiti.json`/`nissan.json`
+  (identical typography structure, brand modes `Infiniti`/`Nissan`).
+
+Both are used by tests and by the CI drift gate; no Figma token required.
+
+## W3C design-token (DTCG) sources
+
+Design-token JSON (nested groups, `$type`, `$value`, `$description`,
+`$extensions` with `com.figma.*` metadata) is parsed by
+`lib/src/figma_gen/model/dtcg_parser.dart` into the same document shape the
+REST API produces, so classification, alias resolution and emission are
+shared between both formats.
+
+**Type mapping** — `com.figma.type` wins, then `$type`, then value shape:
+
+| DTCG | Figma | Dart |
+| --- | --- | --- |
+| `color` (srgb / display-p3 object or `#hex`) | `COLOR` | `Color` |
+| `number`, `dimension` (`{value, unit: px}`) | `FLOAT` | `double` |
+| `string`, `fontFamily` | `STRING` | `String` |
+| `boolean` | `BOOLEAN` | `bool` |
+| `fontWeight` | `FLOAT`/`STRING` | `double`/`String` |
+| composites (`shadow`, `typography`, …) | — | skipped with a warning |
+
+**Multi-file merging** — files whose token-path sets are identical become
+**one collection with one mode per file** (mode name from the root
+`$extensions["com.figma.modeName"]`, falling back to the file name):
+
+```
+tokens.json   (mode "Value")        ┐ structure A → collection "Value"
+infiiti.json  (mode "Infiniti")     ┐
+nissan.json   (mode "Nissan")       ┘ structure B → collection "Infiniti / Nissan"
+```
+
+The brand collection later emits a `ThemeExtension` with
+`AppTypographyVariants.infiniti` / `.nissan` instances.
+
+**References** — `{a.b.c}` strings become Figma `VARIABLE_ALIAS` values
+resolving through the same cycle/depth-safe alias resolver (same file first,
+then globally; unresolved references warn and drop the token).
+`$type` inheritance from groups is honoured, and every dropped token is
+reported as a warning instead of failing the run.
 
 ## Configuration
 
@@ -100,7 +161,9 @@ max_alias_depth: 32           # deeper chains / cycles → warning, skipped
 format: true                  # run `dart format` as the last step
 google_fonts: false           # emit GoogleFonts.getFont(...) instead of fontFamily
 default_font_family: null     # fallback for text styles without a family
-source: null                  # default offline source (same as --source)
+source:                        # offline sources, merged into one document;
+  - tool/fixtures/variables.sample.json   # each entry is a file or a
+  - tool/fixtures/tokens                  # directory of *.json files
 env_file: .env                # where FIGMA_TOKEN / FILE_KEY are read from
 theme:
   light_mode: "Light"         # Figma mode name mapped to ThemeData.light()
@@ -119,7 +182,7 @@ CLI flags override the config:
 | --- | --- |
 | `-c, --config <path>` | Config file (default `figma_config.yaml`) |
 | `-o, --out <dir>` | Override `output_dir` |
-| `-s, --source <path>` | Offline mode: read a cached raw API JSON |
+| `-s, --source <path>` | Offline mode: a REST JSON file, a design-token file, or a directory of them (replaces the `source:` list) |
 | `--file-key <key>` | Override `file_key` |
 | `--check` | Don't write; exit `2` if output on disk differs |
 | `--clean` | Delete stale `*.g.dart` files no longer produced |
@@ -231,30 +294,46 @@ shadow → typography → spacing → radius → size
 leaf matches a known text-style property (`font`, `weight`, `line-height`, …),
 otherwise it is a plain **strings** token.
 
+One exception: a `FLOAT` matching **typography** whose *parent* names a
+text-style property while the leaf does not is a **scale entry** —
+`font-size/24`, `line-height/32`, `letter-spacing/-0_5`, `font-weight/300`.
+The leaf carries a value, not a part name, so these become numeric `size`
+constants instead of joining (and corrupting) a `TextStyle` group.
+
 Tokens are grouped by (category, Figma variable group). Whether a group becomes
 constants or a `ThemeExtension` depends on its modes:
 
 - **Single mode** → `abstract final class` with `static const` fields.
-- **Multiple modes** (e.g. Light/Dark) → `ThemeExtension` subclass with a
-  `static const` instance per mode and a `fromMode()` constructor.
+- **Multiple modes** (e.g. Light/Dark or Infiniti/Nissan) → `ThemeExtension`
+  subclass with a `static const` instance per mode and a `fromMode()`
+  constructor.
+
+Typography splits exactly like colors (`AppPalette` vs `AppColors`): mode
+independent text styles stay `static const` fields of `AppTypography`,
+mode dependent ones become the `ThemeExtension` `AppTypographyVariants` — so
+`AppTypography.bodyRegular` call sites remain const-correct even when brand
+modes exist.
 
 ## Generated output
 
-`dart run bin/figma_gen.dart` produces (from the sample fixture):
+`dart run bin/figma_gen.dart` produces (from the configured `source:` list —
+REST sample + brand design tokens):
 
 ```
 lib/generated/
-├── app_tokens.dart        # barrel: exports everything below
-├── app_palette.g.dart     # primitive colors (single mode → consts)
-├── app_colors.g.dart      # semantic colors (Light/Dark → ThemeExtension)
-├── app_spacing.g.dart     # doubles
-├── app_radius.g.dart      # doubles
-├── app_sizes.g.dart       # doubles
-├── app_strings.g.dart     # strings (multi-mode → ThemeExtension)
-├── app_booleans.g.dart    # bools (multi-mode → ThemeExtension)
-├── app_typography.g.dart  # TextStyle constants / groups
-├── app_shadows.g.dart     # BoxShadow constants
-└── app_theme.g.dart       # AppThemeData + BuildContext extensions
+├── app_tokens.dart                # barrel: exports everything below
+├── app_palette.g.dart             # primitive colors (single mode → consts)
+├── app_colors.g.dart              # semantic colors (Light/Dark → ThemeExtension)
+├── app_spacing.g.dart             # doubles (single mode → consts)
+├── app_radius.g.dart              # doubles (single mode → consts)
+├── app_sizes.g.dart               # doubles: icons + font-size/… scale entries
+├── app_strings.g.dart             # strings (multi-mode → ThemeExtension)
+├── app_booleans.g.dart            # bools (multi-mode → ThemeExtension)
+├── app_typography.g.dart          # mode independent TextStyle constants
+├── app_typography_variants.g.dart # brand TextStyle ThemeExtension
+│                                  #   (Infiniti / Nissan modes)
+├── app_shadows.g.dart             # BoxShadow constants
+└── app_theme.g.dart               # AppThemeData + BuildContext extensions
 ```
 
 ### Mode-independent token → constants
@@ -309,15 +388,34 @@ class AppColors extends ThemeExtension<AppColors> {
 
 ```dart
 abstract final class AppThemeData {
-  static ThemeData light() => _build(Brightness.light, const [AppColors.light, /* … */]);
-  static ThemeData dark()  => _build(Brightness.dark,  const [AppColors.dark,  /* … */]);
+  static ThemeData light() => _build(Brightness.light, const [
+    AppColors.light,
+    AppTypographyVariants.infiniti, // brand mode: first mode fallback
+    /* … */
+  ]);
+  static ThemeData dark()  => _build(Brightness.dark, const [
+    AppColors.dark,
+    AppTypographyVariants.nissan,   // brand mode: last mode fallback
+    /* … */
+  ]);
 }
 
 extension AppColorsContext on BuildContext {
   AppColors get appColors =>
       Theme.of(this).extension<AppColors>() ?? AppColors.light;
 }
+
+extension AppTypographyVariantsContext on BuildContext {
+  AppTypographyVariants get appTypographyVariants =>
+      Theme.of(this).extension<AppTypographyVariants>() ??
+      AppTypographyVariants.infiniti;
+}
 ```
+
+Each extension resolves its own mode: the configured `theme.light_mode` /
+`dark_mode` names are matched per extension (`AppColors` finds `Light`/`Dark`;
+extensions with other modes fall back to their **first** mode for light and
+**last** mode for dark).
 
 Usage in the app — **no mode-dependent values in widget code**:
 
@@ -336,7 +434,9 @@ Container(
 ```
 
 Light/Dark switching works purely through `Theme.of(context)`; the token files
-never need regenerating when the user changes mode.
+never need regenerating when the user changes mode. Brand typography modes are
+picked through `context.appTypographyVariants` (or
+`AppTypographyVariants.fromMode('Infiniti')`).
 
 ## Type safety & naming
 
@@ -380,14 +480,16 @@ jobs:
           channel: stable
       - run: flutter pub get
       # Drift gate: fails (exit 2) if lib/generated is out of date.
-      - run: dart run bin/figma_gen.dart --source tool/fixtures/variables.sample.json --check
+      # The offline `source:` list from figma_config.yaml is used.
+      - run: dart run bin/figma_gen.dart --check
       - run: dart analyze
       - run: flutter test
 ```
 
-To generate from the **real** Figma file instead of the fixture, add secrets
-(`FIGMA_TOKEN`, `FILE_KEY`), export them into the step's env, and drop
-`--source …`. The token needs the `file_variables:read` scope.
+To generate from the **real** Figma file instead of the fixtures, add secrets
+(`FIGMA_TOKEN`, `FILE_KEY`), export them into the step's env, and empty the
+`source:` list in `figma_config.yaml`. The token needs the
+`file_variables:read` scope.
 
 ### Pre-commit hook
 
@@ -406,7 +508,7 @@ when generated files are stale; `--no-verify` bypasses it.
 flutter pub get
 dart analyze          # lint gate
 dart format .         # formatter
-flutter test          # alias resolver, naming, generator (33 tests)
+flutter test          # alias resolver, naming, generator, DTCG parser (75 tests)
 ```
 
 Adding a category or renaming files: see

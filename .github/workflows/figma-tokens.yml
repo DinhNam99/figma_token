@@ -1,11 +1,12 @@
 # Design token pipeline checks.
 #
 # Two modes:
-#   1. Default (this file): offline drift gate against the checked-in fixture.
+#   1. Default (this file): offline drift gate against the fixtures listed in
+#      figma_config.yaml (`source:` — the REST sample + tool/fixtures/tokens/).
 #      No secrets required.
 #   2. Real Figma file: uncomment the "live" step, add repository secrets
 #      FIGMA_TOKEN and FILE_KEY (token needs the `file_variables:read` scope),
-#      and remove `--source ...`.
+#      and empty the `source:` list in figma_config.yaml.
 #
 # Docs: docs/figma_codegen.md
 name: figma-tokens
@@ -38,13 +39,12 @@ jobs:
         run: flutter pub get
 
       # Exit code 2 = generated files on disk differ from a fresh run.
+      # The offline `source:` list from figma_config.yaml is used.
       - name: Check generated tokens are up to date
-        run: >-
-          dart run bin/figma_gen.dart
-          --source tool/fixtures/variables.sample.json
-          --check
+        run: dart run bin/figma_gen.dart --check
 
       # -- Live mode (needs FIGMA_TOKEN + FILE_KEY repository secrets) --
+      # Empty the `source:` list in figma_config.yaml, then:
       # - name: Check generated tokens are up to date (live Figma file)
       #   env:
       #     FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}

@@ -1,0 +1,2505 @@
+{
+  "display": {
+    "lg": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:391",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:390",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 120,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:394",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dd4d10b399b49b3c2c940de21cdb489c86f754dc/3139:59",
+            "targetVariableName": "font-size/120",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 156,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:395",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c467cb665874ef0e8d14826e1dfae86273ce5a25/3139:105",
+            "targetVariableName": "line-height/156",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:396",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "lg-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:401",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:402",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 120,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:403",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dd4d10b399b49b3c2c940de21cdb489c86f754dc/3139:59",
+            "targetVariableName": "font-size/120",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 156,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:404",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c467cb665874ef0e8d14826e1dfae86273ce5a25/3139:105",
+            "targetVariableName": "line-height/156",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:405",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:407",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:408",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 96,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:409",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:369ddf718de380e37445563313cedf67e0afd557/3139:56",
+            "targetVariableName": "font-size/96",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 124,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:410",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1632173f8f75ebfb78457cc02ac1dc90f9d9ad5b/3190:1",
+            "targetVariableName": "line-height/124",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18693:411",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:3",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:4",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 96,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:5",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:369ddf718de380e37445563313cedf67e0afd557/3139:56",
+            "targetVariableName": "font-size/96",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 124,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:6",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1632173f8f75ebfb78457cc02ac1dc90f9d9ad5b/3190:1",
+            "targetVariableName": "line-height/124",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:7",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:8",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:9",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 72,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:10",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:72f98867ccf193f798e47397174fca07f2cf1fa3/3139:55",
+            "targetVariableName": "font-size/72",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 96,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:11",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:26c21c1fe7dd3eae60b6a865e579e8cfd8d0fb69/3178:15",
+            "targetVariableName": "line-height/96",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:12",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:16",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:17",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 72,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:18",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:72f98867ccf193f798e47397174fca07f2cf1fa3/3139:55",
+            "targetVariableName": "font-size/72",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 96,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:19",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:26c21c1fe7dd3eae60b6a865e579e8cfd8d0fb69/3178:15",
+            "targetVariableName": "line-height/96",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18696:20",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    }
+  },
+  "headline": {
+    "lg": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:2",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:3",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 60,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:4",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:511b0eddb41357e2044ebc9c4037c8657d0c2c2e/3139:53",
+            "targetVariableName": "font-size/60",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 76,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:5",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5cd768d66169efcc1afd8dbf8e3fe4b0bcf0fc4d/3157:1",
+            "targetVariableName": "line-height/76",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:6",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "lg-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:34",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:35",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 60,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:36",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:511b0eddb41357e2044ebc9c4037c8657d0c2c2e/3139:53",
+            "targetVariableName": "font-size/60",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 76,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:37",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5cd768d66169efcc1afd8dbf8e3fe4b0bcf0fc4d/3157:1",
+            "targetVariableName": "line-height/76",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:38",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:39",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:40",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 52,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:41",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ad45dfa0f95830d8d77102650991af49201a2ddb/3139:51",
+            "targetVariableName": "font-size/52",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 68,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:42",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7df03df7640521709b514ead6af24b00c40727a4/3139:100",
+            "targetVariableName": "line-height/68",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:43",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:46",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:47",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 52,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:48",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ad45dfa0f95830d8d77102650991af49201a2ddb/3139:51",
+            "targetVariableName": "font-size/52",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 68,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:49",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7df03df7640521709b514ead6af24b00c40727a4/3139:100",
+            "targetVariableName": "line-height/68",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:50",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:51",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:52",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 44,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:53",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbd88983149aa8b2972410483f93f718602e33dc/3143:114",
+            "targetVariableName": "font-size/44",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 56,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:54",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:502cb8b111f6bffe361559be38bc61a1913359fc/3158:7",
+            "targetVariableName": "line-height/56",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18698:55",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:976",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:977",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 44,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:978",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbd88983149aa8b2972410483f93f718602e33dc/3143:114",
+            "targetVariableName": "font-size/44",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 56,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:979",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:502cb8b111f6bffe361559be38bc61a1913359fc/3158:7",
+            "targetVariableName": "line-height/56",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:980",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    }
+  },
+  "title": {
+    "lg": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:981",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:982",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 40,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:983",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bb204a03eaa169ef9167ef9f066f88e6608a612b/3139:49",
+            "targetVariableName": "font-size/40",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 52,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:984",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9c8dbab3e129e61cd7ff0d516cf143df015e96f5/3139:62",
+            "targetVariableName": "line-height/52",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:985",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "lg-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1013",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1014",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 40,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1015",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bb204a03eaa169ef9167ef9f066f88e6608a612b/3139:49",
+            "targetVariableName": "font-size/40",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 52,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1016",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9c8dbab3e129e61cd7ff0d516cf143df015e96f5/3139:62",
+            "targetVariableName": "line-height/52",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1017",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1018",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1019",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1020",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7df94662e5ebc125e75fd32396236b9da28f1fcb/3139:48",
+            "targetVariableName": "font-size/36",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 48,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1021",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b2e506281ce1395fb616d5872f8fe250650bb95d/3154:1",
+            "targetVariableName": "line-height/48",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1022",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1025",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1026",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1027",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7df94662e5ebc125e75fd32396236b9da28f1fcb/3139:48",
+            "targetVariableName": "font-size/36",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 48,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1028",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b2e506281ce1395fb616d5872f8fe250650bb95d/3154:1",
+            "targetVariableName": "line-height/48",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1029",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1030",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1031",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1032",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d65fd264c148f2e903483a99f825b3453404a465/3139:47",
+            "targetVariableName": "font-size/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 40,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1033",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:426c8e277f686885fc8f3d37a77a5afc14db9075/3154:5",
+            "targetVariableName": "line-height/40",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1034",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1037",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1038",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1039",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d65fd264c148f2e903483a99f825b3453404a465/3139:47",
+            "targetVariableName": "font-size/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 40,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1040",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:426c8e277f686885fc8f3d37a77a5afc14db9075/3154:5",
+            "targetVariableName": "line-height/40",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1041",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    }
+  },
+  "body": {
+    "lg": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1042",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1043",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1044",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7df94662e5ebc125e75fd32396236b9da28f1fcb/3139:48",
+            "targetVariableName": "font-size/36",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 52,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1045",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9c8dbab3e129e61cd7ff0d516cf143df015e96f5/3139:62",
+            "targetVariableName": "line-height/52",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1046",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "lg-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1072",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1073",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1074",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7df94662e5ebc125e75fd32396236b9da28f1fcb/3139:48",
+            "targetVariableName": "font-size/36",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 52,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1075",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:9c8dbab3e129e61cd7ff0d516cf143df015e96f5/3139:62",
+            "targetVariableName": "line-height/52",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1076",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1077",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1078",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1079",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d65fd264c148f2e903483a99f825b3453404a465/3139:47",
+            "targetVariableName": "font-size/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 48,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1080",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b2e506281ce1395fb616d5872f8fe250650bb95d/3154:1",
+            "targetVariableName": "line-height/48",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1081",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1084",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1085",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1086",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d65fd264c148f2e903483a99f825b3453404a465/3139:47",
+            "targetVariableName": "font-size/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 48,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1087",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b2e506281ce1395fb616d5872f8fe250650bb95d/3154:1",
+            "targetVariableName": "line-height/48",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1088",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1089",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1090",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 28,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1091",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ab15e5fecbbfdc986bc0cfebb387c0ababb9591/3139:83",
+            "targetVariableName": "font-size/28",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 44,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1092",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:da2d9d1bfa780c2ec7611be626157d3e2b5c16bd/3155:7",
+            "targetVariableName": "line-height/44",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1093",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1096",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1097",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 28,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1098",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ab15e5fecbbfdc986bc0cfebb387c0ababb9591/3139:83",
+            "targetVariableName": "font-size/28",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 44,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1099",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:da2d9d1bfa780c2ec7611be626157d3e2b5c16bd/3155:7",
+            "targetVariableName": "line-height/44",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1100",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    }
+  },
+  "label": {
+    "lg": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1101",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1102",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1103",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d65fd264c148f2e903483a99f825b3453404a465/3139:47",
+            "targetVariableName": "font-size/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 40,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1104",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:426c8e277f686885fc8f3d37a77a5afc14db9075/3154:5",
+            "targetVariableName": "line-height/40",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1105",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "lg-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1131",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1132",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1133",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d65fd264c148f2e903483a99f825b3453404a465/3139:47",
+            "targetVariableName": "font-size/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 40,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1134",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:426c8e277f686885fc8f3d37a77a5afc14db9075/3154:5",
+            "targetVariableName": "line-height/40",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1135",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1136",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1137",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 28,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1138",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ab15e5fecbbfdc986bc0cfebb387c0ababb9591/3139:83",
+            "targetVariableName": "font-size/28",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1139",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1e1ff6f88501e902f29809702235bb90d3034ea/3139:85",
+            "targetVariableName": "line-height/36",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1140",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "md-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1141",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1142",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 28,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1143",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ab15e5fecbbfdc986bc0cfebb387c0ababb9591/3139:83",
+            "targetVariableName": "font-size/28",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1144",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1e1ff6f88501e902f29809702235bb90d3034ea/3139:85",
+            "targetVariableName": "line-height/36",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1145",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1146",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 300,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1147",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e0456580a5be96d7337a878991f05db3a02942a5/3178:3",
+            "targetVariableName": "font-weight/300",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1148",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3def79efd280f07388545fb3bc82c2cdc347773e/3139:81",
+            "targetVariableName": "font-size/24",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1149",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:744f84924434a88700558a765dd2fa9fef8e6cca/3139:84",
+            "targetVariableName": "line-height/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1150",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    },
+    "sm-emphasized": {
+      "font-family": {
+        "$type": "string",
+        "$value": "II02",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1151",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3c8b27564d690fe5fdcc6e1300c32dc6c85a02bf/3178:1",
+            "targetVariableName": "font-family/II02",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1152",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:24f8af396a75d9c90fa1a9e7fc48b6a7844ef24d/3178:5",
+            "targetVariableName": "font-weight/400",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1153",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3def79efd280f07388545fb3bc82c2cdc347773e/3139:81",
+            "targetVariableName": "font-size/24",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1154",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:744f84924434a88700558a765dd2fa9fef8e6cca/3139:84",
+            "targetVariableName": "line-height/32",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:18704:1155",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e5cefb3687f10cf3033c708e18ebf5eff9c8641d/3139:88",
+            "targetVariableName": "letter-spacing/0",
+            "targetVariableSetId": "VariableCollectionId:e257329d7240e072fc17e04b6df39b9abba31303/3139:45",
+            "targetVariableSetName": "Typography Primitives"
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Infiniti"
+  }
+}
